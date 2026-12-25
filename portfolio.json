@@ -1,0 +1,17 @@
+{
+  "name": "YASHRAJ MOHANTY",
+  "bio": [
+    "Hi, I’m Yashraj Mohanty, a computer science graduate. I have hands-on experience with machine learning and deep learning, especially in image processing and now using LLMs. I sometimes like to optimize pipelines.",
+    "I also like cars, video games and not putting my picture online. Find my work and resume below."
+  ],
+  "tags": ["PYTHON", "AGENTIC CODING", "PYTORCH", "TENSORFLOW", "KERAS", "SQL", "PANDAS", "MATPLOTLIB","LANGCHAIN", "AWS", "BIGQUERY"],
+  "projects": [
+    { "name": "Smartsight", "type": "COMPUTER VISION / DEEP LEARNING", "description": "A navigation assistant for visually impaired users. It processes camera video with a depth-estimation network and gives audio cues to help guide movement.", "link": "https://github.com/YashrajMohanty/Smartsight" },
+    { "name": "Procurement AI Agent", "type": "LLM / AGENT", "description": "An AI agent that queries a local vendor database, retrieves historical prices and market benchmarks, and generates RFQs. It can review vendor quote emails, create and send purchase orders, or request better quotes.", "link": "https://github.com/YashrajMohanty/AI-Agent-code-based" },
+    { "name": "RAG Chatbot", "type": "RAG / DOCUMENT SEARCH", "description": "A retrieval-augmented chatbot that preprocesses PDFs, creates embeddings, and stores them for answering questions from a folder of documents.", "link": "https://github.com/YashrajMohanty/RAG-chatbot" },
+    { "name": "Depression Detection Web App", "type": "MACHINE LEARNING / WEB APP", "description": "A web app that estimates susceptibility to depression from reported symptoms, comparing KNN, Naive Bayes, Random Forest, and deep neural network models.", "link": "https://github.com/YashrajMohanty/Depression-Detection-System" },
+    { "name": "Webdriver Update Tool", "type": "UTILITY", "description": "Python-based script to quickly update Selenium webdrivers for Google Chrome, Microsoft Edge and Mozilla Firefox.", "link": "https://github.com/YashrajMohanty/Webdriver-Update-Tool" },
+    { "name": "Steganography Tool", "type": "UTILITY / ENCRYPTION", "description": "A python program to encrypt messages into images and decrypt messages from encrypted images.", "link": "https://github.com/YashrajMohanty/Steganography-tool" }
+  ],
+  "resumePdf": "Resume5.1.pdf"
+}

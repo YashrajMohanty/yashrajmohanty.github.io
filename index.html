@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta id="page-description" name="description" content="A field dossier and project garage portfolio.">
+  <title>Field Dossier — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://esm.sh" crossorigin>
+  <link rel="preload" as="image" href="Reference%20pics/Car1.jpg" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <header class="topbar" id="site-header">
+    <nav aria-label="Main navigation"><a href="#bio">DOSSIER</a><a href="#projects">PROJECTS</a><a href="#resume">RESUME</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-photo" role="img" aria-label="Armored car crossing a desert"></div><div class="hero-vignette"></div><div class="hero-ruler" aria-hidden="true"></div>
+      <div class="hero-copy"><p class="eyebrow"><span>SURVIVOR FILE</span> / OPEN</p><h1 id="hero-name">[NAME]</h1><div class="hero-role">COMPUTER SCIENCE GRADUATE</div><p class="hero-intro">Making useful things for the long road ahead.</p><a class="action-button" href="#projects"><span>⌖</span> ENTER THE GARAGE </a></div>
+    </section>
+    <section class="bio section-shell" id="bio">
+      <div class="section-backdrop bio-backdrop" aria-hidden="true"></div>
+      <div class="section-title"><div><p class="eyebrow"><span>01</span> / PERSONNEL RECORD</p><h2 id="bio-title">Meet the <em>driver.</em></h2></div><span class="title-note">FILE STATUS / ACTIVE</span></div>
+      <div class="dossier"><div class="dossier-rail"><span>IDENTITY / 001</span><svg class="insignia" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38"/><circle cx="50" cy="50" r="26"/><path d="M50 5v90M5 50h90M18 18l64 64M82 18 18 82"/></svg><span>VERIFIED</span></div><div class="dossier-body" id="bio-copy"></div><div class="dossier-index"><span>NO.</span><strong>001</strong><span>ARCHIVE</span></div></div>
+    </section>
+    <section class="garage section-shell" id="projects">
+      <div class="section-backdrop garage-backdrop" aria-hidden="true"></div>
+      <div class="section-title"><div><p class="eyebrow"><span>02</span> / SALVAGED WORKS</p><h2 id="projects-title">Built for the <em>journey.</em></h2></div><div class="garage-tools"><span>PROJECTS / <b id="project-count">08</b></span><div class="scroll-buttons"><button type="button" data-scroll="-1" aria-label="Scroll projects left">←</button><button type="button" data-scroll="1" aria-label="Scroll projects right">→</button></div></div></div>
+      <div class="garage-frame"><div class="track-mark">DRAG / SCROLL TO EXPLORE</div><div class="project-track" id="project-track" tabindex="0" aria-label="Project cards; scroll horizontally"></div><div class="project-scrollbar" id="project-scrollbar" role="scrollbar" aria-label="Project list position" aria-controls="project-track" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span></span></div><div class="track-foot"><span>INVENTORY LOGGED</span><span>01 — 08</span><span>KEEP YOUR EYES ON THE ROAD</span></div></div>
+      <p class="content-error" id="content-error" role="alert" hidden>Portfolio details could not be loaded. Serve this page over HTTP, check that portfolio.json is beside the page, then refresh.</p>
+    </section>
+    <section class="contact section-shell" id="contact"><div class="section-backdrop contact-backdrop" aria-hidden="true"></div><div class="contact-console"><div class="contact-side-mark"><svg class="insignia" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="38"/><circle cx="50" cy="50" r="26"/><path d="M50 5v90M5 50h90M18 18l64 64M82 18 18 82"/></svg></div><div class="contact-content"><p class="eyebrow">03 / OPEN FREQUENCY</p><h2 id="contact-title">Details<br><em>on file.</em></h2><p class="contact-copy">Open the current field resume and review the details.</p><a class="action-button" id="resume-link" href="Resume5.1.pdf" target="_blank" rel="noopener noreferrer"><span>↗</span> VIEW RESUME</a></div></div></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="#top">FIELD DOSSIER / 001</a><span>Mad Max is the intellectual property of Warner Bros. Entertainment Inc. This is an unofficial fan project.</span><a href="#top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
