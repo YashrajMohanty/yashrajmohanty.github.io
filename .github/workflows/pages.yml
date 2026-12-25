@@ -1,0 +1,43 @@
+name: Deploy static portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Stage site files
+        run: |
+          mkdir -p _site/"Reference pics"
+          cp index.html script.js styles.css portfolio.json _site/
+          python -c 'import json, pathlib, shutil; p=pathlib.Path(json.load(open("portfolio.json", encoding="utf-8"))["resumePdf"]); assert p.suffix.lower()==".pdf" and len(p.parts)==1 and not p.is_absolute(), "resumePdf must be a PDF filename in the repository root"; shutil.copy2(p, "_site")'
+          cp "Reference pics/Car1.jpg" "Reference pics/Car2.jpg" "Reference pics/Car3.jpg" "Reference pics/Car4.jpg" _site/"Reference pics"/
+          touch _site/.nojekyll
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
